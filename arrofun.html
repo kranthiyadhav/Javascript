@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <!-- Browser tab title -->
+    <title>Arrow Function</title>
+    <script>
+             // Creating an arrow function named add
+            const add = () =>{
+            // Declaring first variable with value 10
+            let a = 50;
+            // Declaring second variable with value 20
+            let b = 20;
+            // Adding two numbers and storing the result
+            let total = a + b;
+            // Selecting the HTML element using its ID
+            // Displaying the total inside that element
+            document.getElementById("result").innerHTML = total;
+
+        }; 
+        // Arrow function ends
+
+    </script>
+</head>
+<body>
+    <!-- Displaying the heading -->
+
+    <h2>JavaScript Arrow Function</h2>
+
+    <!-- Button click calls the add() function -->
+
+    <button onclick="add()">Total sum</button>
+    <!-- Empty heading to display the result -->
+    <h3 id="result"></h3>
+</body>
+
+</html>

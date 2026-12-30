@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Addition</title>
+    <script>
+        // Wait until HTML is loaded
+        document.addEventListener('DOMContentLoaded', function() 
+        {
+            // Handle form submission
+            document.querySelector('form').onsubmit = function()
+             {
+                // Get first number
+                const num1 = Number(document.querySelector('#num1').value);
+                // Get second number
+                const num2 = Number(document.querySelector('#num2').value);
+                // Add two numbers
+                const result = num1 + num2;
+                // Display result
+                alert(`Total is ${result}`);
+            };
+        });
+    </script>
+</head>
+<body>
+    <h1>Addition Program</h1>
+    <form>
+        <!-- First number -->
+        <input type="number" id="num1" placeholder="First Number">
+        <br><br>
+        <!-- Second number -->
+        <input type="number" id="num2" placeholder="Second Number">
+        <br><br>
+        <!-- Submit button -->
+        <input type="submit" value="Add">
+    </form>
+</body>
+</html>

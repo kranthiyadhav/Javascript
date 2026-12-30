@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>colors</title>
+     <script>
+    //    let counter=0;
+     // Executes JavaScript after the HTML page is fully loaded
+       document.addEventListener('DOMContentLoaded',function(){
+         // Selects all buttons having the class name 'color-change'
+         //forEach() is used to access each button one by one.
+        document.querySelectorAll('.color-change').forEach(function(button){
+            // Runs this function when a button is clicked
+            button.onclick=function(){
+                 // Selects the heading with id 'hello'
+                    // Changes its text color using the button's data-color value
+                    //dataset:- is a JavaScript property used to access custom HTML attributes that start with "data-"
+                document.querySelector('#hello').style.color=button.dataset.color;
+
+            };
+        });
+    });
+
+       
+      
+
+    </script>
+</head>
+<body>
+    <h1 id="hello">Helllo</h1>
+  <button class="color-change" data-color="red">red</button>
+
+  <button class="color-change" data-color="blue">blue</button>
+  <button class="color-change" data-color="green">green</button>
+ 
+</body>
+</html>
