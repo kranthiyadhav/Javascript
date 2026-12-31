@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Asynchronous</title>
+    <script>
+        // Function declaration
+        function msg() 
+        {
+            // First message displays immediately
+            document.getElementById("result").innerHTML = "hello<br>";
+            // Welcome message displays after 3 seconds
+            setTimeout(function() {
+                document.getElementById("result").innerHTML += "Welcome<br>";
+            }, 2000);//2000 it says wait the 2000millisec
+            // This message displays immediately
+            document.getElementById("result").innerHTML += "thank you<br>";
+            // This message also displays immediately
+            document.getElementById("result").innerHTML += "have a nice day!";
+
+        }
+
+    </script>
+
+</head>
+
+<body>
+
+    <!-- Main heading -->
+    <h2>Asynchronous Example</h2>
+
+    <!-- Button to execute the function -->
+    <button onclick="msg()">click me</button>
+
+    <!-- Output will display here -->
+    <h3 id="result"></h3>
+
+</body>
+
+</html>

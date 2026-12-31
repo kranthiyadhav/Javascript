@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <script>
+        // Create a class named Student
+        class Student {
+            // Private variable (hidden from outside)
+            #marks = 90;
+            // Public method to get marks
+            getMarks() {
+                // Return private marks
+                return this.#marks;
+            }
+        }
+        // Create a function
+        function show() {
+            // Create Student object
+            let obj = new Student();
+            // Access marks using public method
+            alert(obj.getMarks());
+        }
+    </script>
+</head>
+<body>
+    <h2>Encapsulation</h2>
+    <!-- Call show() when button is clicked -->
+    <button onclick="show()">Click</button>
+</body>
+</html>

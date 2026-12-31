@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Inheritance</title>
+    <script>
+        // Create parent class Father
+        class Father {
+
+            // Create method named bike
+            bike() {
+                alert("Father has a bike");
+            }
+        }
+        // Son class inherits Father class
+        class Son extends Father {
+        }
+        // Create a function
+        function show() {
+            // Create Son object
+            let obj = new Son();
+
+            // Access inherited bike method
+            obj.bike();
+        }
+    </script>
+</head>
+<body>
+    <h2>Inheritance</h2>
+    <!-- Call show() when button is clicked -->
+    <button onclick="show()">Click</button>
+</body>
+</html>
