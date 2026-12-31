@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <!-- Page title -->
+    <title>Ternary Operator Examples</title>
+    <script>
+    // Wait until the HTML document is completely loaded
+    document.addEventListener("DOMContentLoaded", function() {
+        // 1. Even or Odd Example
+
+        // Store a number in the variable
+        let num = 10;
+
+        // Check whether the number is divisible by 2
+        document.getElementById("demo1").innerHTML =
+        // If remainder is 0, display Even; otherwise, display Odd
+        (num % 2 === 0) ? "Even" : "Odd";
+
+
+        // 2. Biggest Number Example
+
+        // Store two numbers in variables
+        let a = 50, b = 30;
+
+        // Compare two numbers
+       
+        document.getElementById("demo2").innerHTML =
+         // If A is greater than B, display A is Biggest
+        // Otherwise, display B is Biggest
+        (a > b) ? "A is Biggest number" : "B is Biggest number";
+
+
+        // 3. Temperature Example
+
+        // Store temperature value
+        let temp = 29;
+        // Check whether temperature is greater than 30
+        document.getElementById("demo3").innerHTML =
+         // If true, display Hot; otherwise, display Cold
+        (temp > 30) ? "Hot" : "Cold";
+
+
+        // 4. Student Marks Grade Example
+
+        // Store student marks
+        let score = 12;
+        // Check marks and assign grade
+    
+        document.getElementById("demo4").innerHTML =
+        // 90 or above = A Grade
+        // 75 or above = B Grade
+        // 50 or above = C Grade
+        // Otherwise = Fail
+        (score >= 90) ? "A Grade" :
+        (score >= 75) ? "B Grade" :
+        (score >= 50) ? "C Grade" :
+        "Fail";
+
+
+        // 5. Leap Year or Not Example
+        // Store year value
+        let year = 2027;
+        // Check whether the year is divisible by 4
+        document.getElementById("demo5").innerHTML =
+        // If remainder is 0, display Leap Year
+        // Otherwise, display Not Leap Year
+        (year % 4 === 0) ? "Leap Year" : "Not Leap Year";
+
+    });
+
+    </script>
+</head>
+
+<body>
+    <h1>JavaScript Ternary Operator</h1>
+    <p id="demo1"></p>
+    <p id="demo2"></p>
+    <p id="demo3"></p>
+    <p id="demo4"></p>
+    <p id="demo5"></p>
+
+</body>
+</html>

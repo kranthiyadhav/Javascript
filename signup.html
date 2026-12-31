@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Signup Page</title>
+    <script>
+        // Wait until HTML document is completely loaded
+        document.addEventListener("DOMContentLoaded", function()
+         {
+            // Select the form and handle submit event
+            document.querySelector('form').onsubmit = function() 
+            {
+                // Get username from input field
+                const name = document.querySelector('#name').value;
+                // Get email from input field
+                const email = document.querySelector('#email').value;
+                // Get password from input field
+                const password = document.querySelector('#password').value;
+                // Get confirm password
+                const confirmPassword = document.querySelector('#confirm').value;
+                    // Display success message
+                    alert("Signup Successful!\nWelcome " + name);
+            };
+        });
+    </script>
+</head>
+<body>
+    <h1>Signup Form</h1>
+    <form>
+        <!-- Enter username -->
+        <input type="text" id="name" placeholder="Enter Name" required>
+        <br><br>
+        <!-- Enter email -->
+        <input type="email" id="email" placeholder="Enter Email" required>
+        <br><br>
+        <!-- Enter password -->
+        <input type="password" id="password" placeholder="Enter Password" required>
+        <br><br>
+        <!-- Confirm password -->
+        <input type="password" id="confirm" placeholder="Confirm Password" required>
+        <br><br>
+        <!-- Submit signup form -->
+        <input type="submit" value="Sign Up">
+    </form>
+</body>
+</html>

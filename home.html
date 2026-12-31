@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+
+        // Wait until HTML document is completely loaded
+        document.addEventListener("DOMContentLoaded", function ()
+         {
+            // Select the form and handle form submission
+            document.querySelector('form').onsubmit = function ()
+             {
+                // Get the name entered by the user
+                const name = document.querySelector('#name').value;
+
+                // Get the email entered by the user
+                const email = document.querySelector('#email').value;
+
+                // Display name in a popup message
+                alert(`Hello, ${name}!`);
+
+                // Display email in a popup message
+                alert(`Hello, ${email}!`);
+
+            };
+        });
+
+
+
+    </script>
+
+<body>
+    <h1>this is heading</h1>
+    <form>
+        <input autofocus id="name" placeholder="Enter your name" type="text">
+        <input type="submit">
+        <input autofocus id="email" placeholder="Enter your email" type="email">
+        <input type="submit">
+
+
+    </form>
+</body>
+
+</html>

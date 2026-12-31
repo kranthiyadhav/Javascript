@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        document.addEventListener('DOMContentLoaded', ()=>{
+           document.querySelector('#submit').disabled=true;
+             // initially the submit button is disabled
+        document.querySelector('#task').onkeyup =()=>{
+        document.querySelector('#submit').disabled=false;
+        //  when the user will completing the typing, ie they will key u
+    };
+    document.querySelector('form').onsubmit=()=>{
+    const li=document.createElement('li'); 
+    // here we creating a 'li' element usng the 'createElement'
+    li.innerHTML=document.querySelector('#task').value;
+    // what ever we type inside the content inside the input filed it will write as a li element.
+    document.querySelector('#tasks').append(li);
+    document.querySelector('#task').value='';
+    document.querySelector('#submit').disabled=true;
+    return false;
+    };
+        });
+    </script>
+</head>
+<body>
+   <h1>Task</h1>
+   <ul id="tasks">
+    <!-- here li is not included...! -->
+
+   </ul>
+   <form action="">
+    <input type="text" id="task" autocomplete="off" autofocus placeholder="Enter the task">
+    <!-- here we created a input field, what ever we type anything and enter , it will displayed as a list items -->
+<input type="submit" name="" id="submit">   
+</form> 
+</body>
+</html>

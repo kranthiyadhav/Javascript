@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <script>
+        // Create parent class Animal
+        class Animal {
+            // Create method named sound
+            sound() {
+                alert("Animal sound");
+            }
+        }
+        // Dog class inherits Animal class
+        class Dog extends Animal {
+
+            // Override parent sound method
+            sound() {
+                alert("Dog barks");
+            }
+        }
+        // Cat class inherits Animal class
+        class Cat extends Animal {
+
+            // Override parent sound method
+            sound() {
+                alert("Cat meows");
+            }
+        }
+        // Create function
+        function show() {
+            // Create Dog object
+            let d = new Dog();
+            // Create Cat object
+            let c = new Cat();
+            // Call Dog sound method
+            d.sound();
+            // Call Cat sound method
+            c.sound();
+        }
+    </script>
+</head>
+<body>
+    <h2>Polymorphism</h2>
+    <!-- Call show function on click -->
+    <button onclick="show()">Click</button>
+
+</body>
+</html>

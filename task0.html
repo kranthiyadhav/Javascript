@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Task List</title>
+
+    <script>
+        //it cheks html boilerplate downloaded are not , and call the fun using arrow fun
+        document.addEventListener('DOMContentLoaded', () => {
+            //it select the query in id of the tag 
+            //onsubmit is a inbuilt function and using arow fun
+
+            document.querySelector('form').onsubmit = () => {
+
+                // Create new list item 
+                //y we using  const user enter value is const
+                const li = document.createElement('li');
+
+                // Get input value
+                li.innerHTML = document.querySelector('#task').value;
+
+                // Add item to task list
+                document.querySelector('#tasks').append(li);
+
+                // Clear input field
+                document.querySelector('#task').value = '';
+
+                // Stop form submission
+                return false;
+            };
+        });
+    </script>
+</head>
+
+<body>
+    <h1>Tasks</h1>
+
+    <ul id="tasks"></ul>
+
+    <form>
+        <input id="task" autocomplete="off" autofocus placeholder="New Task" type="text">
+        <input type="submit">
+    </form>
+</body>
+</html>

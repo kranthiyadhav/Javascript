@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1>JavaScript Loops</h1>
+<h2>The While Loop with Array</h2>
+
+<p id="demo"></p>
+
+<script>
+let text = "";
+
+const fruits = ["mango", "orange", "banana","graps","apple","cherry"];
+
+let fruit = 4;
+
+while (fruit< fruits.length) {
+    text += "The fruit is " + fruits[fruit] + "<br>";
+    fruit++;
+}
+
+document.getElementById("demo").innerHTML = text;
+</script>
+
+</body>
+</html>

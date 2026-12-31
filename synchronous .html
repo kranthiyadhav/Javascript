@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Synchronous JavaScript</title>
+    <script>
+
+        // Function to demonstrate synchronous execution
+        function msg() {
+            // First statement executes
+            document.getElementById("result").innerHTML = " Hello<br>";
+            // Second statement executes after first
+            document.getElementById("result").innerHTML += " Welcome<br>";
+            // Third statement executes after second
+            document.getElementById("result").innerHTML += "Thank You<br>";
+            // Final statement
+            document.getElementById("result").innerHTML += " Have a Nice Day";
+
+        }
+
+    </script>
+</head>
+
+<body>
+
+    <h2>Synchronous  Example</h2>
+
+    <!-- Button to start execution -->
+    <button onclick="msg()">click here</button>
+
+    <!-- Display output -->
+    <h3 id="result"></h3>
+
+    
+
+</body>
+</html>
